@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" height="220" role="img" aria-label="MediCarePlus featured Java project">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1224" />
+      <stop offset="55%" stop-color="#0d172e" />
+      <stop offset="100%" stop-color="#110d24" />
+    </linearGradient>
+
+    <linearGradient id="borderAnim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#38bdf8;#7b61ff;#00f5d4" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#7b61ff">
+        <animate attributeName="stop-color" values="#7b61ff;#00f5d4;#38bdf8;#7b61ff" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#7b61ff;#00f5d4;#38bdf8" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="52%" stop-color="#00f5d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#7b61ff" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="medGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="neonG" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="mcClip">
+      <rect x="4" y="4" width="912" height="212" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes ecg {
+      to { stroke-dashoffset: -360; }
+    }
+    .ecg-live {
+      stroke-dasharray: 120 240;
+      animation: ecg 2.6s linear infinite;
+    }
+  </style>
+
+  <g clip-path="url(#mcClip)">
+    <!-- Card background -->
+    <rect x="0" y="0" width="920" height="220" fill="url(#cardBg)" />
+
+    <!-- Subtle glow orb -->
+    <circle cx="115" cy="110" r="145" fill="url(#medGlow)">
+      <animate attributeName="r" values="130;160;130" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Moving glass sheen -->
+    <rect x="-320" y="0" width="280" height="220" fill="url(#sheen)" transform="skewX(-18)">
+      <animate attributeName="x" values="-340;1150" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Left Medical Plus Emblem -->
+    <g transform="translate(88, 110)">
+      <circle r="44" fill="#071021" stroke="url(#borderAnim)" stroke-width="2" filter="url(#neonG)" />
+      <circle r="52" fill="none" stroke="#00f5d4" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="8 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite" />
+      </circle>
+      <!-- Plus icon -->
+      <rect x="-8" y="-22" width="16" height="44" rx="4" fill="#00f5d4" filter="url(#neonG)">
+        <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="-22" y="-8" width="44" height="16" rx="4" fill="#00f5d4" filter="url(#neonG)">
+        <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Main Info -->
+    <g transform="translate(174, 48)">
+      <!-- Label Pill -->
+      <rect x="0" y="-12" width="168" height="24" rx="12" fill="#00f5d4" fill-opacity="0.12" stroke="#00f5d4" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="14" cy="0" r="3.5" fill="#00f5d4">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="26" y="4" fill="#00f5d4" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.4">FEATURED PROJECT</text>
+
+      <!-- Repo Title -->
+      <text x="0" y="46" fill="#f8fafc" font-size="34" font-weight="800" class="sans" letter-spacing="0.4">MediCare<tspan fill="#00f5d4">Plus</tspan></text>
+
+      <!-- Subtitle -->
+      <text x="0" y="76" fill="#94a3b8" font-size="14.5" class="sans">Public Java repository by <tspan fill="#38bdf8" class="mono">@jithma111</tspan> — click to explore source code on GitHub.</text>
+
+      <!-- Bottom Meta Pills -->
+      <g transform="translate(0, 102)">
+        <!-- Java -->
+        <rect x="0" y="0" width="88" height="28" rx="8" fill="#172036" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1" />
+        <circle cx="18" cy="14" r="5" fill="#b07219" />
+        <text x="31" y="18.5" fill="#fde68a" font-size="12.5" font-weight="600" class="mono">Java</text>
+
+        <!-- Stars -->
+        <rect x="100" y="0" width="96" height="28" rx="8" fill="#172036" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+        <text x="115" y="18.5" fill="#38bdf8" font-size="12.5" font-weight="600" class="mono">★ Public</text>
+
+        <!-- CTA -->
+        <rect x="208" y="0" width="170" height="28" rx="8" fill="#00f5d4" fill-opacity="0.14" stroke="#00f5d4" stroke-opacity="0.65" stroke-width="1" />
+        <text x="293" y="18.5" text-anchor="middle" fill="#00f5d4" font-size="12" font-weight="700" class="mono">VIEW REPO →</text>
+      </g>
+    </g>
+
+    <!-- Right-side Animated ECG Heartbeat Monitor -->
+    <g transform="translate(650, 44)">
+      <rect x="0" y="0" width="234" height="132" rx="12" fill="#050914" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2" />
+      <!-- Monitor grid -->
+      <line x1="0" y1="33" x2="234" y2="33" stroke="#00f5d4" stroke-opacity="0.08" />
+      <line x1="0" y1="66" x2="234" y2="66" stroke="#00f5d4" stroke-opacity="0.08" />
+      <line x1="0" y1="99" x2="234" y2="99" stroke="#00f5d4" stroke-opacity="0.08" />
+      <line x1="58" y1="0" x2="58" y2="132" stroke="#00f5d4" stroke-opacity="0.08" />
+      <line x1="117" y1="0" x2="117" y2="132" stroke="#00f5d4" stroke-opacity="0.08" />
+      <line x1="175" y1="0" x2="175" y2="132" stroke="#00f5d4" stroke-opacity="0.08" />
+
+      <text x="14" y="22" fill="#64748b" font-size="9.5" class="mono" letter-spacing="1.2">PULSE // LIVE</text>
+      <circle cx="216" cy="18" r="3.5" fill="#00f5d4" filter="url(#neonG)">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="1.1s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Baseline ECG -->
+      <path d="M 10 74 L 54 74 L 68 74 L 78 52 L 90 96 L 103 34 L 116 92 L 127 74 L 154 74 L 166 64 L 178 74 L 224 74"
+            fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <!-- Animated glowing ECG -->
+      <path d="M 10 74 L 54 74 L 68 74 L 78 52 L 90 96 L 103 34 L 116 92 L 127 74 L 154 74 L 166 64 L 178 74 L 224 74"
+            fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" class="ecg-live" filter="url(#neonG)" />
+
+      <text x="14" y="118" fill="#00f5d4" font-size="10" class="mono" letter-spacing="0.8">STATUS: ACTIVE</text>
+      <text x="220" y="118" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">JAVA</text>
+    </g>
+  </g>
+
+  <!-- Animated neon outer border -->
+  <rect x="4" y="4" width="912" height="212" rx="16" ry="16" fill="none" stroke="url(#borderAnim)" stroke-width="2" />
+</svg>
