@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="100%" height="205" role="img" aria-label="Focus Domains: Artificial Intelligence, Robotics, Quantum Computing">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091122" />
+      <stop offset="100%" stop-color="#0d1429" />
+    </linearGradient>
+
+    <linearGradient id="cyanBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="skyBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="violetBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.5" />
+    </linearGradient>
+
+    <filter id="dGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+
+  <!-- CARD 1: Artificial Intelligence -->
+  <g transform="translate(8, 10)">
+    <rect width="380" height="185" rx="14" fill="url(#cardBg)" stroke="url(#cyanBorder)" stroke-width="1.5" />
+
+    <!-- Animated Neural Network Icon -->
+    <g transform="translate(26, 26)">
+      <rect width="92" height="72" rx="10" fill="#060c18" stroke="#00f5d4" stroke-opacity="0.25" />
+      <!-- Edges -->
+      <g stroke="#00f5d4" stroke-opacity="0.32" stroke-width="1.2">
+        <line x1="18" y1="20" x2="46" y2="16" />
+        <line x1="18" y1="20" x2="46" y2="36" />
+        <line x1="18" y1="52" x2="46" y2="36" />
+        <line x1="18" y1="52" x2="46" y2="56" />
+        <line x1="46" y1="16" x2="74" y2="26" />
+        <line x1="46" y1="36" x2="74" y2="26" />
+        <line x1="46" y1="36" x2="74" y2="48" />
+        <line x1="46" y1="56" x2="74" y2="48" />
+      </g>
+      <!-- Signal Pulse Dots -->
+      <circle r="2.2" fill="#00f5d4" filter="url(#dGlow)">
+        <animateMotion dur="2.2s" repeatCount="indefinite" path="M18,20 L46,36 L74,26" />
+      </circle>
+      <circle r="2.2" fill="#38bdf8" filter="url(#dGlow)">
+        <animateMotion dur="2.6s" repeatCount="indefinite" path="M18,52 L46,36 L74,48" />
+      </circle>
+      <!-- Nodes -->
+      <g fill="#00f5d4">
+        <circle cx="18" cy="20" r="3.6" />
+        <circle cx="18" cy="52" r="3.6" />
+        <circle cx="46" cy="16" r="3.6" />
+        <circle cx="46" cy="36" r="4.2">
+          <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="46" cy="56" r="3.6" />
+        <circle cx="74" cy="26" r="3.6" />
+        <circle cx="74" cy="48" r="3.6" />
+      </g>
+    </g>
+
+    <text x="136" y="48" fill="#00f5d4" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.6">DOMAIN 01</text>
+    <text x="136" y="74" fill="#f1f5f9" font-size="20" font-weight="700" class="sans">Artificial</text>
+    <text x="136" y="96" fill="#f1f5f9" font-size="20" font-weight="700" class="sans">Intelligence</text>
+
+    <text x="26" y="136" fill="#94a3b8" font-size="13" class="sans">BSc IT specialization at SLIIT — exploring</text>
+    <text x="26" y="156" fill="#94a3b8" font-size="13" class="sans">intelligent systems, ML &amp; neural architectures.</text>
+  </g>
+
+  <!-- CARD 2: Robotics -->
+  <g transform="translate(410, 10)">
+    <rect width="380" height="185" rx="14" fill="url(#cardBg)" stroke="url(#skyBorder)" stroke-width="1.5" />
+
+    <!-- Animated Robotics Gimbal / Radar Icon -->
+    <g transform="translate(26, 26)">
+      <rect width="92" height="72" rx="10" fill="#060c18" stroke="#38bdf8" stroke-opacity="0.25" />
+      <g transform="translate(46, 36)">
+        <circle r="24" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="6 4">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+        </circle>
+        <circle r="15" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="28 18">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6s" repeatCount="indefinite" />
+        </circle>
+        <!-- Articulated sweep arm -->
+        <line x1="0" y1="0" x2="21" y2="0" stroke="#00f5d4" stroke-width="2" stroke-linecap="round" filter="url(#dGlow)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite" />
+        </line>
+        <!-- Sensor core -->
+        <circle r="4.5" fill="#38bdf8" filter="url(#dGlow)" />
+        <circle r="2" fill="#060c18" />
+        <!-- Corner reticle ticks -->
+        <path d="M -26 -22 L -26 -26 L -22 -26 M 22 -26 L 26 -26 L 26 -22 M 26 22 L 26 26 L 22 26 M -22 26 L -26 26 L -26 22"
+              fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+      </g>
+    </g>
+
+    <text x="136" y="48" fill="#38bdf8" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.6">DOMAIN 02</text>
+    <text x="136" y="76" fill="#f1f5f9" font-size="22" font-weight="700" class="sans">Robotics</text>
+    <text x="136" y="96" fill="#64748b" font-size="11" class="mono">AUTONOMY • CONTROL</text>
+
+    <text x="26" y="136" fill="#94a3b8" font-size="13" class="sans">Passionate about embodied intelligence,</text>
+    <text x="26" y="156" fill="#94a3b8" font-size="13" class="sans">automation, sensors &amp; smart hardware.</text>
+  </g>
+
+  <!-- CARD 3: Quantum Computing -->
+  <g transform="translate(812, 10)">
+    <rect width="380" height="185" rx="14" fill="url(#cardBg)" stroke="url(#violetBorder)" stroke-width="1.5" />
+
+    <!-- Animated Quantum Qubit Icon -->
+    <g transform="translate(26, 26)">
+      <rect width="92" height="72" rx="10" fill="#060c18" stroke="#a78bfa" stroke-opacity="0.25" />
+      <g transform="translate(46, 36)">
+        <g transform="rotate(-24)">
+          <ellipse rx="27" ry="10" fill="none" stroke="#a78bfa" stroke-opacity="0.8" stroke-width="1.3" />
+          <circle r="2.6" fill="#c4b5fd" filter="url(#dGlow)">
+            <animateMotion dur="3.4s" repeatCount="indefinite" path="M -27,0 A 27,10 0 1,1 27,0 A 27,10 0 1,1 -27,0" />
+          </circle>
+        </g>
+        <g transform="rotate(36)">
+          <ellipse rx="27" ry="10" fill="none" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.3" />
+          <circle r="2.4" fill="#38bdf8" filter="url(#dGlow)">
+            <animateMotion dur="4.2s" repeatCount="indefinite" path="M 27,0 A 27,10 0 1,0 -27,0 A 27,10 0 1,0 27,0" />
+          </circle>
+        </g>
+        <g transform="rotate(90)">
+          <ellipse rx="24" ry="8.5" fill="none" stroke="#00f5d4" stroke-opacity="0.55" stroke-width="1.1" />
+        </g>
+        <circle r="4.8" fill="#a78bfa" filter="url(#dGlow)">
+          <animate attributeName="r" values="4;5.6;4" dur="2.6s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+
+    <text x="136" y="48" fill="#a78bfa" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.6">DOMAIN 03</text>
+    <text x="136" y="74" fill="#f1f5f9" font-size="20" font-weight="700" class="sans">Quantum</text>
+    <text x="136" y="96" fill="#f1f5f9" font-size="20" font-weight="700" class="sans">Computing</text>
+
+    <text x="26" y="136" fill="#94a3b8" font-size="13" class="sans">Curious about qubits, quantum algorithms,</text>
+    <text x="26" y="156" fill="#94a3b8" font-size="13" class="sans">and the future of next-gen computation.</text>
+  </g>
+</svg>
